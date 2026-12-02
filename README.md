@@ -13,3 +13,10 @@ habit. The program writes it to `/output/entry.txt`:
 
 Run locally: `MAKEFUN_OUTPUT_DIR=out node main.ts` (Node 22+, standard
 library only, deterministic, no network).
+
+## Verification
+
+- Entry text: 109 characters / 109 bytes of the 160-character maximum
+  (gate: 1–160 characters, single line, UTF-8, no trailing newline).
+- Program: Node 22 stdlib-only, no network, no randomness or timers; two
+  local runs byte-identical, each under 1 second (wall limit 60 seconds).
